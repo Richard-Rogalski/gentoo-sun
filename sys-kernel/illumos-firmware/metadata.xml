@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+<maintainer type="person">
+	<email>rrogalski@rrogal.ski</email>
+	<name>Richard-Rogalski</name>
+</maintainer>
+<use>
+	<flag name="non-redistributable">Install also non-redistributable firmware files</flag>
+</use>
+</pkgmetadata>
